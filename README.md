@@ -1,3 +1,4 @@
+
 # Weather App
 
 A weather application built using HTML, CSS and JavaScript.
@@ -16,3 +17,4 @@ https://weather-app-amit-fangal.vercel.app
 - CSS
 - JavaScript
 - Weather API
+
